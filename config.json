@@ -1,0 +1,129 @@
+{
+    "channels": [
+        {
+            "source_channel": -1003600485403,
+            "destination_channel": -1005861376175,
+            "start_message_id": 3875,
+            "end_message_id": 3973,
+            "allowed_bots": [
+                "Not_Provider_Bot",
+                "content_provider_xbot"
+            ],
+            "enabled": true,
+            "monitor_new": true,
+            "no_captions": false,
+            "use_forum_topics": true,
+            "of_mode": false,
+            "direct_forward": false
+        },
+        {
+            "source_channel": -1003963653421,
+            "destination_channel": -1005891442755,
+            "start_message_id": 3187,
+            "end_message_id": 3290,
+            "allowed_bots": [
+                "Not_Provider_Bot",
+                "content_provider_xbot",
+                "maal_x_bot"
+            ],
+            "enabled": true,
+            "monitor_new": true,
+            "no_captions": false,
+            "use_forum_topics": false,
+            "of_mode": false,
+            "direct_forward": false
+        },
+        {
+            "source_channel": -1004316633612,
+            "destination_channel": -1005841321375,
+            "start_message_id": 24227,
+            "end_message_id": 25711,
+            "allowed_bots": [
+                "Not_Provider_Bot",
+                "content_provider_xbot",
+                "maal_x_bot"
+            ],
+            "enabled": true,
+            "monitor_new": true,
+            "no_captions": false,
+            "use_forum_topics": false,
+            "of_mode": false,
+            "direct_forward": false
+        },
+        {
+            "source_channel": -1003469959231,
+            "destination_channel": -1005614401513,
+            "start_message_id": 7,
+            "end_message_id": 1370,
+            "allowed_bots": [
+                "Not_Provider_Bot",
+                "content_provider_xbot",
+                "maal_x_bot",
+                "tista_tgbot"
+            ],
+            "enabled": true,
+            "monitor_new": true,
+            "no_captions": false,
+            "use_forum_topics": false,
+            "of_mode": false,
+            "direct_forward": false
+        },
+        {
+            "source_channel": -1003944117220,
+            "destination_channel": -1005876127020,
+            "start_message_id": 5317,
+            "end_message_id": 5817,
+            "allowed_bots": [
+                "Not_Provider_Bot",
+                "content_provider_xbot"
+            ],
+            "enabled": true,
+            "monitor_new": true,
+            "no_captions": true,
+            "use_forum_topics": false,
+            "of_mode": true,
+            "direct_forward": false
+        }
+    ],
+    "sleep_times": {
+        "between_channels": 5,
+        "between_messages": 3,
+        "between_bot_commands": 5,
+        "between_bot_channel_messages": 3,
+        "bot_file_wait_timeout": 25,
+        "bot_check_interval": 2,
+        "delete_sent_message_after": 5,
+        "join_wait": 3,
+        "after_leave_cooldown": 150
+    },
+    "speed_profile": "normal",
+    "batch_processing": {
+        "enabled": true,
+        "batch_size": 50,
+        "gap_scan_on_start": true
+    },
+    "media": {
+        "respect_noforwards": true,
+        "verify_destination_deep": false
+    },
+    "bot": {
+        "page_limit": 200,
+        "album_settle_seconds": 2,
+        "late_wait_timeout": 120,
+        "max_empty_rounds": 3,
+        "allow_resend_after_timeout": false
+    },
+    "jobs": {
+        "lease_seconds": 900,
+        "max_attempts": 8,
+        "timeout_seconds": 21600,
+        "inline_flood_max_seconds": 900,
+        "max_flood_retries": 6,
+        "album_settle_seconds": 4,
+        "relay_inline_rounds": 6
+    },
+    "paths": {
+        "jobs_db": "/data/forwarder_jobs.db",
+        "session_dir": "/data/sessions"
+    }
+}
